@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://radar-herramientas-mx.github.io/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://radar-herramientas-mx.github.io/ofertas/desbrozadora-inalambrica-electrica-y-soplador-de-aire-kit-de-mlm6693901728.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://radar-herramientas-mx.github.io/ofertas/kit-compresor-aerografo-portatil-recargable-para-maquillaje-rosa-con-mlm5609338832.html</loc>
@@ -188,12 +194,6 @@
   </url>
   <url>
     <loc>https://radar-herramientas-mx.github.io/ofertas/calibrador-vernier-digital-con-pantalla-led-ultra-clara-rango-mlm2796293395.html</loc>
-    <lastmod>2026-11-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://radar-herramientas-mx.github.io/ofertas/desbrozadora-inalambrica-electrica-4500w-32000rpm-faghto-4-en-1-mlm3487746527.html</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>

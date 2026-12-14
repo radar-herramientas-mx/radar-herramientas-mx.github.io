@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://radar-herramientas-mx.github.io/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://radar-herramientas-mx.github.io/ofertas/esmeriladora-angular-sin-carbones-inalambrica-4-1-2-anirona-mlm3800559484.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://radar-herramientas-mx.github.io/ofertas/hidrolavadora-electrica-portatil-1600-psi-1200w-alta-presion-amarillo-mlm1932698151.html</loc>
@@ -337,12 +343,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://radar-herramientas-mx.github.io/ofertas/sierra-circular-sin-carbones-inalambrico-7-1-4-anirona-mlm2237911409.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://radar-herramientas-mx.github.io/ofertas/rotomartillo-inalambrico-brushless-20v-4j-sds-plus-2-bateria-mlm5727397900.html</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>daily</changefreq>
@@ -361,7 +361,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://radar-herramientas-mx.github.io/ofertas/taladro-inalambrico-150nm-brushless-1-2-4ah-anirona-promax-mlm5727385220.html</loc>
+    <loc>https://radar-herramientas-mx.github.io/ofertas/taladro-rotomartillo-esmeriladora-angular-inalambricos-20v-mlm3068060521.html</loc>
     <lastmod>2026-11-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>

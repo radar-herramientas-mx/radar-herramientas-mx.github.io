@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://radar-herramientas-mx.github.io/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://radar-herramientas-mx.github.io/ofertas/termo-anemometro-extech-an100-flujo-y-velocidad-del-aire-mlm3435847472.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://radar-herramientas-mx.github.io/ofertas/2pcs-caja-organizadora-de-plastica-tornillos-tuercas-y-piezas-mlm4020922272.html</loc>
@@ -356,12 +362,6 @@
   </url>
   <url>
     <loc>https://radar-herramientas-mx.github.io/ofertas/ymafly-soplador-de-aire-inalambrico-verde-21v-2-baterias-mlm6394636256.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://radar-herramientas-mx.github.io/ofertas/rotomartillo-inalambrico-brushless-20v-4j-sds-plus-2-bateria-mlm5727397900.html</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
